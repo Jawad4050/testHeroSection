@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+
+  /* Font variables (used by next/font/google) */
+  --font-sans: var(--font-inter);
+  --font-heading: var(--font-inter);
+  --font-madimi: var(--font-madimi);
+  --font-body: var(--font-poppins);
+  --font-bayon: var(--font-bayon);
+
+  /* Optional - if you’re using --color-background and --color-foreground elsewhere */
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --background: #ffffff;
+    --foreground: #000000;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body), sans-serif;
+}
+
+button,
+a {
+  cursor: pointer;
+}
+
+h1 {
+  font-family: var(--font-madimi) !important;
+}
+
+.font-madimi {
+  font-family: var(--font-madimi) !important;
+}
+
+.font-inter {
+  font-family: var(--font-heading)!important;
+  font-weight: 400;
+}
+
+.font-poppins {
+  font-family: var(--font-poppins)!important;
+  font-weight: 400;
+}
+
+.font-bayon{
+  font-family: var(--font-bayon)!important;
+}
+
+
+h2,
+h3,
+h4,
+h5 {
+  font-family: var(--font-heading);
+}
+
+p {
+  font-family: var(--font-body), sans-serif;
+  font-weight: 400;
+}
+
+.vjs-big-play-button{
+  border-radius: 50%!important;
+  width: 80px!important;
+  height: 80px!important;
+  margin-top: -42px!important;
+}
+
+.video-js .vjs-big-play-button .vjs-icon-placeholder:before{
+  display: flex!important;
+  align-items: center!important;
+  justify-content: center!important;
+}
